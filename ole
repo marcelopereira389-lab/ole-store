@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Primeira versão OLÉ Store"
+git branch -M main
+git remote add origin https://github.com/marcelopereira389-lab/ole-store.git
+git push -u origin main
